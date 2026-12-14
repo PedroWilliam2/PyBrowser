@@ -91,8 +91,3 @@ In naval history, a **Grumete** was a young crew member learning the ropes and h
 
 The browser carries that name as a little tribute to those sailors.
 
----
-
-## 📝 License
-
-MIT License: break it, shit on it, sail away, and change the logo—if you can.
